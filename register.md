@@ -1,1 +1,1 @@
-enter file content here
+student can create an account with name email and password
