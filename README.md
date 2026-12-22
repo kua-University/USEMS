@@ -5,7 +5,7 @@ Product Goal
 To develop an online exit pass system that replaces the traditional paper-based permission process for students leaving university. Students can request exit permission online, proctors can approve requests, and security verifies the approval digitally.
 Scrum Roles
 Product Owner: [Kemeria Abdela]
-Scrum Master: [Kemer Ahmed]
+Scrum Master: [Kalkidan Mamaru]
 Development Team 1
 [Kalkidan Atinkut]
 [kemeria Abdela]
