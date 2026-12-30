@@ -1,0 +1,6 @@
+# How Clothing Pass Requests Work
+
+1. A student requests a clothing pass.
+2. A proctor reviews the request.
+3. The proctor approves or rejects it.
+4. The system generates pass codes with issue and expiry times.
